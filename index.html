@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bingo da sorte </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> BINGO DA SORTE </h1>
+        
+        <div class="inputs">
+            <label for="minimo">Número Mínimo:</label>
+            <input type="number" id="minimo" value="1" min="1">
+            
+            <label for="maximo">Número Máximo:</label>
+            <input type="number" id="maximo" value="75" min="1">
+        </div>
+
+        <button id="sortearBtn">Sorteio de Número:</button>
+        <button id="resetBtn">Reiniciar</button>
+
+        <div class="saida">
+            <h2>Último Número Sorteado:</h2>
+            <p id="ultimoSorteado" class="numero-atual">--</p>
+
+            <h2>Números Sorteados: </h2>
+            <div id="historico" class="historico">
+                <p>Nenhum número sorteado ainda.</p>
+            </div>
+            
+            <p id="msgErro" class="erro"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
